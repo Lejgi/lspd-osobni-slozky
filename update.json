@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "notes": [
-    "První verze aplikace Osobní složky"
+    "Zkušební aktualizace – ověření, že automatické aktualizace fungují"
   ],
   "files": [
     {
@@ -16,23 +16,23 @@
     },
     {
       "path": "main.js",
-      "sha256": "e87860fee407319636fe50afea1dda6b5d55b4385f59898b94b2b4567727c476",
-      "size": 16631
+      "sha256": "c09e184ec448bd4cb6bd69c6a360e932664f8b7b6babd941e2556e8de96b532c",
+      "size": 16079
     },
     {
       "path": "package.json",
-      "sha256": "97d597ca7aabf2f868e5fa0d78bf6b5580b5f49c8a58d540914f27d2e1c00322",
+      "sha256": "82d7829238251cea9a483b11610ce3299070109fb2b89553220280cad89de763",
       "size": 357
     },
     {
       "path": "preload.js",
-      "sha256": "3fcc30224257b8804256d721746341f96fb6bc800a9d03b5b48da7a0b3412660",
-      "size": 3735
+      "sha256": "b854cf105099bccd5697c4440eff04a1da42bfd788c058d54323d2233788e175",
+      "size": 3954
     },
     {
       "path": "src/app.js",
-      "sha256": "479ba55b88b9dd85b5c857b40ede45fa34c26687c91f6c87fdc6141404489f9d",
-      "size": 58002
+      "sha256": "cb35cf2916c74f0e1bf1c048d12999b812db6b6ee3b41b1638ae1617451457c4",
+      "size": 58525
     },
     {
       "path": "src/fonts/inter/400.css",

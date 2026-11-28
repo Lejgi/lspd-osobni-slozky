@@ -1,7 +1,7 @@
 {
   "name": "lspd-osobni-slozky",
   "productName": "LSPD Osobní složky",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Pomocník pro osobní složky – LSPD (FiveM RP)",
   "main": "main.js",
   "private": true,
