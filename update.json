@@ -1,0 +1,448 @@
+{
+  "version": "1.0.0",
+  "notes": [
+    "První verze aplikace Osobní složky"
+  ],
+  "files": [
+    {
+      "path": "assets/icon.ico",
+      "sha256": "82124c1e521f3b82a23b3922903fafdfb9d1f61279588d20a891c858b58139f5",
+      "size": 73542
+    },
+    {
+      "path": "assets/icon.png",
+      "sha256": "b2498882e27962f57f0c1433c52125271b625130f585e04fe0542b774f9b54e6",
+      "size": 96659
+    },
+    {
+      "path": "main.js",
+      "sha256": "e87860fee407319636fe50afea1dda6b5d55b4385f59898b94b2b4567727c476",
+      "size": 16631
+    },
+    {
+      "path": "package.json",
+      "sha256": "97d597ca7aabf2f868e5fa0d78bf6b5580b5f49c8a58d540914f27d2e1c00322",
+      "size": 357
+    },
+    {
+      "path": "preload.js",
+      "sha256": "3fcc30224257b8804256d721746341f96fb6bc800a9d03b5b48da7a0b3412660",
+      "size": 3735
+    },
+    {
+      "path": "src/app.js",
+      "sha256": "479ba55b88b9dd85b5c857b40ede45fa34c26687c91f6c87fdc6141404489f9d",
+      "size": 58002
+    },
+    {
+      "path": "src/fonts/inter/400.css",
+      "sha256": "a3c5db28cea5bcb68859bac8b109ee3cf1248378ce816a6be88624375e6cdd8e",
+      "size": 2654
+    },
+    {
+      "path": "src/fonts/inter/500.css",
+      "sha256": "16f8304fe0847db4603dd9cb30d8f29ed38d38b325211bf5d9d5a674e563ee15",
+      "size": 2654
+    },
+    {
+      "path": "src/fonts/inter/600.css",
+      "sha256": "28c3e6cf056708cf439c53d3ed761614c20a9100dc339c6b65afade6ae6b383f",
+      "size": 2654
+    },
+    {
+      "path": "src/fonts/inter/LICENSE",
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "size": 4477
+    },
+    {
+      "path": "src/fonts/inter/files/inter-cyrillic-400-normal.woff",
+      "sha256": "6e441a6c94788318fa02b6d0a633aa29eebe27b69c6567eb1e59b4edc68ed70e",
+      "size": 9780
+    },
+    {
+      "path": "src/fonts/inter/files/inter-cyrillic-400-normal.woff2",
+      "sha256": "f0bb586459ce8f09b238285040f17e3e9e9538b2c5a7aae0775194e33c36c3c3",
+      "size": 7712
+    },
+    {
+      "path": "src/fonts/inter/files/inter-cyrillic-500-normal.woff",
+      "sha256": "5be18e0345781cb882a267798518553c0e915174fc70731ab5f085ca64ba1ebc",
+      "size": 9940
+    },
+    {
+      "path": "src/fonts/inter/files/inter-cyrillic-500-normal.woff2",
+      "sha256": "b77a86ec16aadc157f4a99e8898d71cd75ea264753d9bdf13f962f8c3988cbb0",
+      "size": 7900
+    },
+    {
+      "path": "src/fonts/inter/files/inter-cyrillic-600-normal.woff",
+      "sha256": "cc190ed1b64eb650a4ad7e97c7a668cb8b34acd9c4c7f7bf4372c0cbacd35795",
+      "size": 9936
+    },
+    {
+      "path": "src/fonts/inter/files/inter-cyrillic-600-normal.woff2",
+      "sha256": "6c2a37f82a676bcd441b735e4e2cda4edb8873a059ab9c362a84f0711f257041",
+      "size": 7972
+    },
+    {
+      "path": "src/fonts/inter/files/inter-cyrillic-ext-400-normal.woff",
+      "sha256": "5cb2f1cc0936f89a42ceae34f5a5720248dc5b8114c12b1c33a7d2ef01a9b6b9",
+      "size": 13336
+    },
+    {
+      "path": "src/fonts/inter/files/inter-cyrillic-ext-400-normal.woff2",
+      "sha256": "ef572f9187a8be018d9d9c2c6b77c1f6cb2af4199f02fc16c292ea10ab25a2cc",
+      "size": 10232
+    },
+    {
+      "path": "src/fonts/inter/files/inter-cyrillic-ext-500-normal.woff",
+      "sha256": "e250c05aebcf49971e0b25f476992dd463c28c0292ebb204d9db542fb5066ca7",
+      "size": 13452
+    },
+    {
+      "path": "src/fonts/inter/files/inter-cyrillic-ext-500-normal.woff2",
+      "sha256": "1c2db92d3cd9b237ca7c9c07af556d542f28ded1db54cd4382cf776501c5291f",
+      "size": 10432
+    },
+    {
+      "path": "src/fonts/inter/files/inter-cyrillic-ext-600-normal.woff",
+      "sha256": "a5073285409443f4653c858de58c5dc0bfc2fd33e60d8747388345e7c5ab1ab3",
+      "size": 13464
+    },
+    {
+      "path": "src/fonts/inter/files/inter-cyrillic-ext-600-normal.woff2",
+      "sha256": "509fca9c59564f9a846fa69bc647f9b050fc11abf1c9f6f3da71fb2d5ed425bd",
+      "size": 10484
+    },
+    {
+      "path": "src/fonts/inter/files/inter-greek-400-normal.woff",
+      "sha256": "bdae9d28729e8c68587d5d54e216d771a40d7a6800e824586a6e2f570c2f10df",
+      "size": 9924
+    },
+    {
+      "path": "src/fonts/inter/files/inter-greek-400-normal.woff2",
+      "sha256": "c15ddd00a9927b56f5c655a41f976f79bd848a20cce91fc14227751872a1cc27",
+      "size": 7776
+    },
+    {
+      "path": "src/fonts/inter/files/inter-greek-500-normal.woff",
+      "sha256": "86d55a4b1b9cbced7e61e76d5d44cf49d0bd1c814d3df2de67b7136ab4fdcece",
+      "size": 9980
+    },
+    {
+      "path": "src/fonts/inter/files/inter-greek-500-normal.woff2",
+      "sha256": "cc197d79d33a3615a047baae85f4d1957f6f98b8898313658e160b1d519b1b6f",
+      "size": 7920
+    },
+    {
+      "path": "src/fonts/inter/files/inter-greek-600-normal.woff",
+      "sha256": "090b24e22fc4ddf41450d13bdec81c8a74808b9fc7edaf8df06c909b177a8992",
+      "size": 10032
+    },
+    {
+      "path": "src/fonts/inter/files/inter-greek-600-normal.woff2",
+      "sha256": "9c5a897f9d9fcfe60d90631d766ae62b4bf1edd76633fa7a4b2f8c87e036789b",
+      "size": 7944
+    },
+    {
+      "path": "src/fonts/inter/files/inter-greek-ext-400-normal.woff",
+      "sha256": "4f2b6f92ddfece8812e79774d446218aa6e0773ff8c2d31130fe2bdc23bd22d0",
+      "size": 7064
+    },
+    {
+      "path": "src/fonts/inter/files/inter-greek-ext-400-normal.woff2",
+      "sha256": "eadedd9e13c2582430a9fb1519eb86152fdabb483a6f66d90f8d8a52e977a1b7",
+      "size": 5264
+    },
+    {
+      "path": "src/fonts/inter/files/inter-greek-ext-500-normal.woff",
+      "sha256": "c85d11bde719108cc9a4f6f5b008087f6c36493b47395580d4f5336182b0f0c7",
+      "size": 7192
+    },
+    {
+      "path": "src/fonts/inter/files/inter-greek-ext-500-normal.woff2",
+      "sha256": "75a9ec9383a3b7a7bf7cfb94f64edf38d9cfdc5f7ffa0cbed2733627a6e4426d",
+      "size": 5428
+    },
+    {
+      "path": "src/fonts/inter/files/inter-greek-ext-600-normal.woff",
+      "sha256": "efc7aa9cce5c505dd8cc4c4daf00247fa805f37bcda96079239ba3358ab27dfb",
+      "size": 7212
+    },
+    {
+      "path": "src/fonts/inter/files/inter-greek-ext-600-normal.woff2",
+      "sha256": "399f94d75aa73403e40e2353e8c0cc75c38f7362a6ca263b3b02d9723157ffe5",
+      "size": 5432
+    },
+    {
+      "path": "src/fonts/inter/files/inter-latin-400-normal.woff",
+      "sha256": "e20fa0b4fd2dd26e4d14b3ac3cc922509c3a63fa5e910e90c614544aa042dd45",
+      "size": 30696
+    },
+    {
+      "path": "src/fonts/inter/files/inter-latin-400-normal.woff2",
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "size": 23664
+    },
+    {
+      "path": "src/fonts/inter/files/inter-latin-500-normal.woff",
+      "sha256": "9b42c108da48b5ed55a3072e815ffee2d271562e6c0dd6998910e8f9c09e0a3d",
+      "size": 31284
+    },
+    {
+      "path": "src/fonts/inter/files/inter-latin-500-normal.woff2",
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "size": 24272
+    },
+    {
+      "path": "src/fonts/inter/files/inter-latin-600-normal.woff",
+      "sha256": "6a9cb3a509b4eeaf12b7dda6c4aacac3e85d07f4201bf4dd716e332e692b87bd",
+      "size": 31260
+    },
+    {
+      "path": "src/fonts/inter/files/inter-latin-600-normal.woff2",
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "size": 24452
+    },
+    {
+      "path": "src/fonts/inter/files/inter-latin-ext-400-normal.woff",
+      "sha256": "22ae8360fbad24d2af7c6c9898a346c881774dc87f7cf94bd262c48ad58d7116",
+      "size": 47560
+    },
+    {
+      "path": "src/fonts/inter/files/inter-latin-ext-400-normal.woff2",
+      "sha256": "6744a7f509ebc6ab220a6cd4ea77e898adf014f03d88dcda5d45d8a9feefb4e9",
+      "size": 35000
+    },
+    {
+      "path": "src/fonts/inter/files/inter-latin-ext-500-normal.woff",
+      "sha256": "30d2903ce97f8a89ea0e9c083b42cb8bf97e7bbb5607e7f00352815f19cb0d5b",
+      "size": 48492
+    },
+    {
+      "path": "src/fonts/inter/files/inter-latin-ext-500-normal.woff2",
+      "sha256": "2c6fbc42d315528beb06c1096df45487bf4186c4b78b8111d12c9c951f8acca2",
+      "size": 36024
+    },
+    {
+      "path": "src/fonts/inter/files/inter-latin-ext-600-normal.woff",
+      "sha256": "22ff20a6170674fb9637c2a072227be86303bb6ec52b829b9d7077405f7196a6",
+      "size": 48668
+    },
+    {
+      "path": "src/fonts/inter/files/inter-latin-ext-600-normal.woff2",
+      "sha256": "e4bdf67b0cd15ca9e184509275be95db942195d3cc2b17f6a0452f2adf75d0bf",
+      "size": 36260
+    },
+    {
+      "path": "src/fonts/inter/files/inter-vietnamese-400-normal.woff",
+      "sha256": "54aa42d325bcdfd623ecb9eac4a5e3c6420c63d7b86e9d8545fb479f653beb57",
+      "size": 6500
+    },
+    {
+      "path": "src/fonts/inter/files/inter-vietnamese-400-normal.woff2",
+      "sha256": "547ad9fdaeb0ae43487f4b8a02e47c36553c0c0cb73c8aa98f93b7b615f6b55d",
+      "size": 4972
+    },
+    {
+      "path": "src/fonts/inter/files/inter-vietnamese-500-normal.woff",
+      "sha256": "18a4a09f751671cd8929d7c66e8fe7d820b511c36e51cf6047ffceab88eec4a4",
+      "size": 6596
+    },
+    {
+      "path": "src/fonts/inter/files/inter-vietnamese-500-normal.woff2",
+      "sha256": "44e36aa5a8f12130029a29bb0e6695d0262b67446ce321e878b1fb56162b5de6",
+      "size": 5112
+    },
+    {
+      "path": "src/fonts/inter/files/inter-vietnamese-600-normal.woff",
+      "sha256": "24a01e7bd947aeef91ae8f7b8edeb23fadaf5ceda34a610ce62d2bbdaea57e83",
+      "size": 6640
+    },
+    {
+      "path": "src/fonts/inter/files/inter-vietnamese-600-normal.woff2",
+      "sha256": "1aeb94ae9db052a4a2fe6f3046f928cff1fdbd7abdf870a9a01c13cae6faeba5",
+      "size": 5100
+    },
+    {
+      "path": "src/fonts/montserrat/600.css",
+      "sha256": "0b99856dfde1b2f5933b7ee7a43dfaf86f095e78f9ecfc2735a257578292d086",
+      "size": 2115
+    },
+    {
+      "path": "src/fonts/montserrat/700.css",
+      "sha256": "49edbaba0566917f7b7dd6f28925fe4b1b99d82633b48ebb0966ff273bd2393e",
+      "size": 2115
+    },
+    {
+      "path": "src/fonts/montserrat/800.css",
+      "sha256": "84ab1c8fbf645b0cf30da90962da5be5b07e0bd990c8218df2cfc77e875f70a9",
+      "size": 2115
+    },
+    {
+      "path": "src/fonts/montserrat/LICENSE",
+      "sha256": "f429f739351287574c0c3175a9222bb3e49c7cad3f568a04f2c08d74c107724e",
+      "size": 4509
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-cyrillic-600-normal.woff",
+      "sha256": "e43f70482ed5f31349432c33e73a9fbf3f73491b98b2c881fa0351dbe71b4217",
+      "size": 10976
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-cyrillic-600-normal.woff2",
+      "sha256": "12fe2b174f70b732553c46dae097be6a70b3f4a3d3cf305dbbbf236ac3b182b7",
+      "size": 11120
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-cyrillic-700-normal.woff",
+      "sha256": "045bd7c4e47fa6e32d2c2eb2b739050f0e30eec8da01b3dac4eed3467a299f29",
+      "size": 10928
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-cyrillic-700-normal.woff2",
+      "sha256": "c6880741986ff5648d6b6c08ebbacfe7ba77861a002bff2643b8af4221f40d34",
+      "size": 11160
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-cyrillic-800-normal.woff",
+      "sha256": "5e25e27cb096fc27d247878d088c43ce2dc2839f5fe8bdf80114c7af0fa1a030",
+      "size": 10924
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-cyrillic-800-normal.woff2",
+      "sha256": "e9796e8de1954ee72e8d5de23d26bb8f577d4b903abae1fe11db8904279516ef",
+      "size": 11180
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-cyrillic-ext-600-normal.woff",
+      "sha256": "9e00d8fdf9541ec2e41da6444499631de33fa2f976136adea0af76c85dc01792",
+      "size": 12084
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-cyrillic-ext-600-normal.woff2",
+      "sha256": "5cdc3c54c076ef8ce55a8e21e306c9a57720c48b5f77853e28a6abd62aa23c15",
+      "size": 12060
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-cyrillic-ext-700-normal.woff",
+      "sha256": "f5b4da408ba6252566942f8910a76278dd3839e9ac5dd5bdc9f67a4553176f57",
+      "size": 12076
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-cyrillic-ext-700-normal.woff2",
+      "sha256": "b930b83240c1c3e2aa3c81e24b828c8e68bba79f7d23483f6346cdb5fce5173f",
+      "size": 12060
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-cyrillic-ext-800-normal.woff",
+      "sha256": "9693830cf4c1b4304095ae7f80dfcc3bc4401514f56d4250d57b0118d3772c70",
+      "size": 12036
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-cyrillic-ext-800-normal.woff2",
+      "sha256": "f61413d2fbb61e639bdb53e4e47b7b6f275953b408b18eeb0b200fb66d55c4cf",
+      "size": 12144
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-latin-600-normal.woff",
+      "sha256": "97ec588256114183969b5f3d3a53ce26d9beb1f04c8373c866f318afc85638c0",
+      "size": 20548
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-latin-600-normal.woff2",
+      "sha256": "d857325c360f7128b347ca924c1974967aaa886ba47dad22e4042d6c38b26a83",
+      "size": 18688
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-latin-700-normal.woff",
+      "sha256": "ff51c769e51acaa5ffbb8091441ff4e365e41ff21f7e4c05d1cd5650514d6fd3",
+      "size": 20672
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-latin-700-normal.woff2",
+      "sha256": "f9d9e65b15372cebcafc3acd1e664a564c5c4b23278de4d5760de9a13c530371",
+      "size": 18824
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-latin-800-normal.woff",
+      "sha256": "26f9e611260b72c43467d0a0ab4f56c5068ec431e41d9e3088fa74117ca086d8",
+      "size": 20660
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-latin-800-normal.woff2",
+      "sha256": "ba826fb84c2e961578adf3a08b5778b87905d4443445d1d56d84f9f157d5ea4b",
+      "size": 19012
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-latin-ext-600-normal.woff",
+      "sha256": "519a67a81579600b703ed5fc636a2c48b21085d948c3c7c667136b91c831b7f5",
+      "size": 41036
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-latin-ext-600-normal.woff2",
+      "sha256": "1d8a4af6a50cc4f7561e8484d5bff39acda90016b8e8cbb5cee69c253bb02750",
+      "size": 33192
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-latin-ext-700-normal.woff",
+      "sha256": "9829177ccd843b997deb7f5e5458a435bdb5fa79f0ae327976c119bacde570fd",
+      "size": 41344
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-latin-ext-700-normal.woff2",
+      "sha256": "a59fcc944a712e213a2f3bd994367129217c75f24a9155a5a3c1a0f5fd2cc9a7",
+      "size": 33532
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-latin-ext-800-normal.woff",
+      "sha256": "d54740b154f92d9fff855599f16bb2435ea68803b9795388574432d45092d7b7",
+      "size": 41688
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-latin-ext-800-normal.woff2",
+      "sha256": "59f6ebeb71a14c64edc538eba78a010c1c9ef680a66a559ec3cf4b0d12db1a8b",
+      "size": 33624
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-vietnamese-600-normal.woff",
+      "sha256": "b2038f48f2a9968cca1728140bd16fbed6170973909ba91d391e6c3e5e1449a4",
+      "size": 7304
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-vietnamese-600-normal.woff2",
+      "sha256": "c4875c3754e594f283a2dbec1086da519d784f559cb7062b6d4d9721b667acd8",
+      "size": 7904
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-vietnamese-700-normal.woff",
+      "sha256": "9b38aecdaa108e02cd2b16e8b4831c9b1e298cb560e69cad38c0f6c37b28223e",
+      "size": 7304
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-vietnamese-700-normal.woff2",
+      "sha256": "da6ed50e8a351c07e86d912207c8dd7a336c644ff6dbf2a40555a08f2406519e",
+      "size": 7904
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-vietnamese-800-normal.woff",
+      "sha256": "20ece9e9814aa6304cd7cab78f244962b80f2693460e711e8706b7bf295e43ab",
+      "size": 7328
+    },
+    {
+      "path": "src/fonts/montserrat/files/montserrat-vietnamese-800-normal.woff2",
+      "sha256": "24f149c36fd7d848a1f7beb294f829a8764927181d3002f7b02021295e75f8fd",
+      "size": 7900
+    },
+    {
+      "path": "src/index.html",
+      "sha256": "5fc0e0aec34a22ae77954552ca3f478d0948e28841937ff3a91013f6cdc1e4da",
+      "size": 2472
+    },
+    {
+      "path": "src/styles.css",
+      "sha256": "355c6cea5bc0019c7d731df6d26566ac62bad5966f234b649daf0eef8b3a4ba6",
+      "size": 53965
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "lspd-osobni-slozky",
+  "productName": "LSPD Osobní složky",
+  "version": "1.0.0",
+  "description": "Pomocník pro osobní složky – LSPD (FiveM RP)",
+  "main": "main.js",
+  "private": true,
+  "updateUrl": "https://raw.githubusercontent.com/Lejgi/lspd-osobni-slozky/main",
+  "updateRepo": "Lejgi/lspd-osobni-slozky",
+  "updateRef": "main"
+}
