@@ -1,8 +1,9 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "notes": [
-    "Redaty mají správný popis – jde o hodnocení (jízda s hodnotitelem a otázky na vědomosti), ne o trest",
-    "Odstraněno nepotřebné tlačítko „Složka s daty“"
+    "Nové tlačítko „Ze Sboru MDT“ – vybereš policistu ze Sboru v MDT Pomocníkovi a jméno, hodnost a BN se vyplní samy",
+    "Nová sekce Povýšení – nejnovější povýšení nastaví hodnost a ukáže, jak dlouho na ní policista je",
+    "Text pro Discord delší než 2000 znaků se rozdělí na části, které kopíruješ postupně"
   ],
   "files": [
     {
@@ -17,23 +18,23 @@
     },
     {
       "path": "main.js",
-      "sha256": "96d51faf81c18cb52fbe32bcec32689cfa9605e99b34583952aaefc5d099ef56",
-      "size": 16760
+      "sha256": "5fb5f0cd1107dddf10baaeebf89df4cb88743dc51a4d1c39348f7cabf810ca4f",
+      "size": 17668
     },
     {
       "path": "package.json",
-      "sha256": "6599ca67935161bfa7aece4797a86ad4362d5886a7ea45b901df403540a65aaa",
+      "sha256": "de00c871badc5c2f80ce12ace0112a9f6d341faaa4e1db8121ec8aba465ed546",
       "size": 357
     },
     {
       "path": "preload.js",
-      "sha256": "a0909661062ae1e7b603249dbd407e3f63f387ea7d1c06aada64b7770a8b8c36",
-      "size": 3779
+      "sha256": "f576bb1d035b299a3295f7e700a17f5c30c9c99992896de39c72e30cc167d9d5",
+      "size": 3886
     },
     {
       "path": "src/app.js",
-      "sha256": "06f83d20057b1ed48de4a11805f5b81638282270ff40c532497b4e7c5d8e266c",
-      "size": 57937
+      "sha256": "6857014413a7fc8db09ea57e161801c80bee9379f804f863eba0f48546897f8b",
+      "size": 73558
     },
     {
       "path": "src/fonts/inter/400.css",
@@ -437,13 +438,13 @@
     },
     {
       "path": "src/index.html",
-      "sha256": "423ae20a4e1784d6eb19cf255c1a85c324425e25d772cb2cba54e25dd58a1d4d",
-      "size": 2379
+      "sha256": "795389d201a1a9b35867785bf13e8bd98c62798625afc83612e2e118e3e1aca6",
+      "size": 2461
     },
     {
       "path": "src/styles.css",
-      "sha256": "355c6cea5bc0019c7d731df6d26566ac62bad5966f234b649daf0eef8b3a4ba6",
-      "size": 53965
+      "sha256": "9954512fccb773005612e2caae4180f1cd9181d315105fad40267a9c3c3ff9b5",
+      "size": 54605
     }
   ]
 }

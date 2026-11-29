@@ -745,3 +745,13 @@ mark { background: rgba(245, 165, 36, 0.3); color: inherit; border-radius: 3px; 
 .rec-row.with-ref .txt { grid-column: 1 / 3; grid-row: 2; }
 .rec-row.with-ref .icon-btn { grid-column: 3; grid-row: 1; }
 .ver { font-size: 11px; color: var(--dim); padding: 4px 12px 0; font-variant-numeric: tabular-nums; }
+
+/* ---------- Povýšení, Discord po částech, Sbor ---------- */
+.hint { font-size: 11px; color: var(--green); margin-top: 5px; min-height: 0; }
+.hint:empty { display: none; }
+.out-bar { flex-wrap: wrap; }
+.out-bar .meta.warn { color: var(--amber); }
+.out-bar .parts { display: flex; flex-wrap: wrap; gap: 6px; }
+.sbor-list { display: flex; flex-direction: column; gap: 3px; margin-top: 12px; max-height: 52vh; overflow-y: auto; }
+.sbor-list .file-item { width: 100%; text-align: left; }
+.sbor-list .has { font-size: 10.5px; color: var(--green); background: var(--green-bg); border-radius: 6px; padding: 2px 7px; white-space: nowrap; }
