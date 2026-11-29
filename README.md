@@ -4,9 +4,8 @@ Pomocník pro osobní složky – LSPD (FiveM RP).
 
 Z této složky si aplikace stahuje **automatické aktualizace**. Celý program pro první instalaci je ZIP, který rozesílá správce.
 
-Aktuální verze: **1.0.3**
+Aktuální verze: **1.0.4**
 
 ## Co je nového
-- Nové tlačítko „Ze Sboru MDT“ – vybereš policistu ze Sboru v MDT Pomocníkovi a jméno, hodnost a BN se vyplní samy
-- Nová sekce Povýšení – nejnovější povýšení nastaví hodnost a ukáže, jak dlouho na ní policista je
-- Text pro Discord delší než 2000 znaků se rozdělí na části, které kopíruješ postupně
+- „Ze Sboru“ teď bere online Sbor ze serveru – funguje i bez MDT Pomocníka a má vždy aktuální hodnosti
+- Když se hodnost ve Sboru liší od hodnosti ve složce, aplikace to ukáže a nabídne ji převzít

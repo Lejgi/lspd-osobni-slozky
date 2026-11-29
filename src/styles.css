@@ -755,3 +755,5 @@ mark { background: rgba(245, 165, 36, 0.3); color: inherit; border-radius: 3px; 
 .sbor-list { display: flex; flex-direction: column; gap: 3px; margin-top: 12px; max-height: 52vh; overflow-y: auto; }
 .sbor-list .file-item { width: 100%; text-align: left; }
 .sbor-list .has { font-size: 10.5px; color: var(--green); background: var(--green-bg); border-radius: 6px; padding: 2px 7px; white-space: nowrap; }
+.hint.sbor { color: var(--amber); }
+.link-btn { color: var(--blue2); text-decoration: underline; font: inherit; padding: 0 2px; cursor: pointer; background: none; border: 0; }
