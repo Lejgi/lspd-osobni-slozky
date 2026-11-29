@@ -1,7 +1,8 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "notes": [
-    "Zkušební aktualizace – ověření, že automatické aktualizace fungují"
+    "Redaty mají správný popis – jde o hodnocení (jízda s hodnotitelem a otázky na vědomosti), ne o trest",
+    "Odstraněno nepotřebné tlačítko „Složka s daty“"
   ],
   "files": [
     {
@@ -16,23 +17,23 @@
     },
     {
       "path": "main.js",
-      "sha256": "c09e184ec448bd4cb6bd69c6a360e932664f8b7b6babd941e2556e8de96b532c",
-      "size": 16079
+      "sha256": "96d51faf81c18cb52fbe32bcec32689cfa9605e99b34583952aaefc5d099ef56",
+      "size": 16760
     },
     {
       "path": "package.json",
-      "sha256": "82d7829238251cea9a483b11610ce3299070109fb2b89553220280cad89de763",
+      "sha256": "6599ca67935161bfa7aece4797a86ad4362d5886a7ea45b901df403540a65aaa",
       "size": 357
     },
     {
       "path": "preload.js",
-      "sha256": "b854cf105099bccd5697c4440eff04a1da42bfd788c058d54323d2233788e175",
-      "size": 3954
+      "sha256": "a0909661062ae1e7b603249dbd407e3f63f387ea7d1c06aada64b7770a8b8c36",
+      "size": 3779
     },
     {
       "path": "src/app.js",
-      "sha256": "cb35cf2916c74f0e1bf1c048d12999b812db6b6ee3b41b1638ae1617451457c4",
-      "size": 58525
+      "sha256": "06f83d20057b1ed48de4a11805f5b81638282270ff40c532497b4e7c5d8e266c",
+      "size": 57937
     },
     {
       "path": "src/fonts/inter/400.css",
@@ -436,8 +437,8 @@
     },
     {
       "path": "src/index.html",
-      "sha256": "5fc0e0aec34a22ae77954552ca3f478d0948e28841937ff3a91013f6cdc1e4da",
-      "size": 2472
+      "sha256": "423ae20a4e1784d6eb19cf255c1a85c324425e25d772cb2cba54e25dd58a1d4d",
+      "size": 2379
     },
     {
       "path": "src/styles.css",
